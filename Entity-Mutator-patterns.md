@@ -131,10 +131,10 @@ public Optional<String> description(@NonNull String description) {
 - JPA `@Column` documentation: [Oracle JPA @Column](https://docs.oracle.com/javaee/7/api/javax/persistence/Column.html)
 - Java Optional: [Java SE Documentation](https://docs.oracle.com/javase/8/docs/api/java/util/Optional.html)
 - Project entity examples:  
-  - [Area.java](https://github.com/JoseCanova/brainz/tree/main/brainz/src/main/java/org/nanotek/brainz/base/entity/org/nanotek/brainz/base/entity/Area.java)
-  - [Artist.java](https://github.com/JoseCanova/brainz/tree/main/brainz/src/main/java/org/nanotek/brainz/base/entity/org/nanotek/brainz/base/entity/Artist.java)
-  - [Genre.java](https://github.com/JoseCanova/brainz/tree/main/brainz/src/main/java/org/nanotek/brainz/base/entity/org/nanotek/brainz/base/entity/Genre.java)
-  - [ArtistAliasType.java](https://github.com/JoseCanova/brainz/tree/main/brainz/src/main/java/org/nanotek/brainz/base/entity/org/nanotek/brainz/base/entity/ArtistAliasType.java)
+  - [Area.java](https://github.com/JoseCanova/brainz/tree/main/brainz/src/main/java/org/nanotek/brainz/base/entity/Area.java)
+  - [Artist.java](https://github.com/JoseCanova/brainz/tree/main/brainz/src/main/java/org/nanotek/brainz/base/entity/Artist.java)
+  - [Genre.java](https://github.com/JoseCanova/brainz/tree/main/brainz/src/main/java/org/nanotek/brainz/base/entity/Genre.java)
+  - [ArtistAliasType.java](https://github.com/JoseCanova/brainz/tree/main/brainz/src/main/java/org/nanotek/brainz/base/entity/ArtistAliasType.java)
   - [ArtistType.java](https://github.com/JoseCanova/brainz/tree/main/brainz/src/main/java/org/nanotek/brainz/base/entity/ArtistType.java)
 
 ---
