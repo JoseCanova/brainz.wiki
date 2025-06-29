@@ -45,7 +45,7 @@ Defines the accessor method used on the repository, returning the projection (`G
 ```java
 // src/main/java/org/nanotek/brainz/base/repository/accessor/GenreNameAccessor.java
 public interface GenreNameAccessor<T> {
-    Optional<T> findByGenreName(String genreName);
+    Optional<T> findByGenreName(@NotNull String genreName);
 }
 ```
 
