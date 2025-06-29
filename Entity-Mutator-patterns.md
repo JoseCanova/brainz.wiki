@@ -95,7 +95,35 @@ public Optional<String> artistName(String artistName) {
     return Optional.of(artistName).map(a -> this.artistName = a);
 }
 ```
+## Using `@NonNull` to Enforce Non-nullability
 
+When your JPA entity field is annotated as `@Column(nullable = false)`, it must never be set to `null`. To enforce this semantic correctness at the code level, use the `@NonNull` annotation from `org.springframework.lang`. This is especially helpful for static analysis tools and makes your intent clear to other developers and IDEs.
+
+**Example:**
+
+```java
+import org.springframework.lang.NonNull;
+
+@Column(name = "description", nullable = false)
+private String description;
+
+/**
+ * Sets the description.
+ * @param description the new description, must not be null
+ * @return an Optional containing the new description
+ */
+public Optional<String> description(@NonNull String description) {
+    return Optional.of(description).map(p -> this.description = p);
+}
+```
+
+**Key Points:**
+- The `@NonNull` annotation on the parameter documents and enforces that `null` is not an acceptable value.
+- If `null` is passed, `Optional.of(description)` will throw a `NullPointerException`, matching the database constraint.
+- IDEs and static analysis tools will highlight any incorrect usage.
+
+> **Tip:**  
+> Always use `@NonNull` for parameters of mutator methods when the corresponding JPA column is `nullable = false`. This ensures your code and your database schema are aligned for null safety.
 ---
 
 ## References
