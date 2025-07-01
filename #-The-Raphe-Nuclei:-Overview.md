@@ -40,3 +40,4 @@ The raphe nuclei are involved in a wide range of essential processes, including:
   Includes the **raphe obscurus**, **raphe magnus**, and others, each with specific roles and connections.
 
 ---
+(Serotonin pathway)[https://en.wikipedia.org/wiki/Serotonin_pathway]
