@@ -77,3 +77,12 @@ Based on your result files (round1.txt, round2.txt, ...), `ArtistCredit` is "alw
 - [Symmetric Group](https://en.wikipedia.org/wiki/Symmetric_group)
 
 ---
+
+## 8. Code for Future Refactoring
+
+```java
+public BreadthFirstIterator<Class<? extends BaseEntity>,PriorityEdge>
+getBreadthFirstIterator(Class<? extends BaseEntity> class1){
+    return new BreadthFirstIterator<Class<? extends BaseEntity>,PriorityEdge> (entityDirectedGraph,class1);
+}
+```
