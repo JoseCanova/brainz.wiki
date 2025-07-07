@@ -182,3 +182,78 @@ Adaptive Priority Logic Generalize beyond a hardcoded weight==2.0 check—perhap
 The processGraphByBreadthFirst method elegantly fuses breadth-first traversal with shortest-path weighting to discover and record the “distance” between every ordered pair of entities. Although its brute-force Dijkstra calls can become costly for large graphs, strategic caching or hybrid BFS approaches can tame the complexity. Finally, the adaptive priority scheme based on meta-model edge weights opens pathways for dynamic reordering of processing order, which could be key in applications like incremental graph indexing or real-time metadata synchronization.
 
 If you’d like concrete code examples for any of the suggested extensions—or a dive into visual layouts and performance benchmarks—just let me know!
+
+
+```mermaid
+graph LR
+
+  Track -- "1.0" --> Recording
+  Track -- "2.0" --> ArtistCredit
+  Recording -- "1.0" --> ArtistCredit
+  Isrc -- "1.0" --> Recording
+  Isrc -- "2.0" --> ArtistCredit
+
+  RecordingAlias -- "1.0" --> Recording
+  RecordingAlias -- "1.0" --> RecordingAliasType
+  RecordingAlias -- "2.0" --> ArtistCredit
+
+  Label -- "1.0" --> Area
+  Label -- "1.0" --> LabelType
+  Label -- "2.0" --> AreaType
+  Area -- "1.0" --> AreaType
+
+  ArtistAlias -- "1.0" --> Artist
+  ArtistAlias -- "1.0" --> ArtistAliasType
+  ArtistAlias -- "2.0" --> Area
+  ArtistAlias -- "2.0" --> ArtistType
+  ArtistAlias -- "2.0" --> Gender
+  ArtistAlias -- "3.0" --> AreaType
+
+  Artist -- "1.0" --> Area
+  Artist -- "1.0" --> ArtistType
+  Artist -- "1.0" --> Gender
+  Artist -- "2.0" --> AreaType
+
+  ReleaseGroup -- "1.0" --> ReleaseGroupPrimaryType
+  ReleaseGroup -- "1.0" --> ArtistCredit
+  Release -- "1.0" --> ReleaseGroup
+  Release -- "1.0" --> ReleasePackaging
+  Release -- "1.0" --> ReleaseStatus
+  Release -- "1.0" --> ArtistCredit
+  Release -- "1.0" --> Language
+  Release -- "2.0" --> ReleaseGroupPrimaryType
+
+  ReleaseAlias -- "1.0" --> Release
+  ReleaseAlias -- "1.0" --> ReleaseAliasType
+  ReleaseAlias -- "2.0" --> ReleasePackaging
+  ReleaseAlias -- "2.0" --> ReleaseGroup
+  ReleaseAlias -- "2.0" --> ReleaseStatus
+  ReleaseAlias -- "2.0" --> ArtistCredit
+  ReleaseAlias -- "2.0" --> Language
+  ReleaseAlias -- "3.0" --> ReleaseGroupPrimaryType
+
+  ReleaseLabel -- "1.0" --> Label
+  ReleaseLabel -- "1.0" --> Release
+  ReleaseLabel -- "2.0" --> Area
+  ReleaseLabel -- "2.0" --> LabelType
+  ReleaseLabel -- "2.0" --> ReleasePackaging
+  ReleaseLabel -- "2.0" --> ReleaseGroup
+  ReleaseLabel -- "2.0" --> ReleaseStatus
+  ReleaseLabel -- "2.0" --> ArtistCredit
+  ReleaseLabel -- "2.0" --> Language
+  ReleaseLabel -- "3.0" --> AreaType
+  ReleaseLabel -- "3.0" --> ReleaseGroupPrimaryType
+
+  Medium -- "1.0" --> MediumFormat
+  Medium -- "1.0" --> Release
+  Medium -- "2.0" --> ReleasePackaging
+  Medium -- "2.0" --> ReleaseGroup
+  Medium -- "2.0" --> ReleaseStatus
+  Medium -- "2.0" --> ArtistCredit
+  Medium -- "2.0" --> Language
+  Medium -- "3.0" --> ReleaseGroupPrimaryType
+
+  Work -- "1.0" --> WorkType
+
+  Instrument -- "1.0" --> InstrumentType
+```
