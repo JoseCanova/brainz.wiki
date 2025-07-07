@@ -257,3 +257,81 @@ graph LR
 
   Instrument -- "1.0" --> InstrumentType
 ```
+
+```graphviz
+digraph MusicMetadata {
+  rankdir=LR;
+  node [shape=ellipse, fontsize=10];
+  edge [fontsize=9];
+
+  "Track" -> "Recording"         [label="1.0"];
+  "Track" -> "ArtistCredit"      [label="2.0"];
+  "Recording" -> "ArtistCredit"  [label="1.0"];
+  "Isrc" -> "Recording"          [label="1.0"];
+  "Isrc" -> "ArtistCredit"       [label="2.0"];
+
+  "RecordingAlias" -> "Recording"           [label="1.0"];
+  "RecordingAlias" -> "RecordingAliasType"  [label="1.0"];
+  "RecordingAlias" -> "ArtistCredit"        [label="2.0"];
+
+  "Label" -> "Area"          [label="1.0"];
+  "Label" -> "LabelType"     [label="1.0"];
+  "Label" -> "AreaType"      [label="2.0"];
+  "Area" -> "AreaType"       [label="1.0"];
+
+  "ArtistAlias" -> "Artist"           [label="1.0"];
+  "ArtistAlias" -> "ArtistAliasType"  [label="1.0"];
+  "ArtistAlias" -> "Area"             [label="2.0"];
+  "ArtistAlias" -> "ArtistType"       [label="2.0"];
+  "ArtistAlias" -> "Gender"           [label="2.0"];
+  "ArtistAlias" -> "AreaType"         [label="3.0"];
+
+  "Artist" -> "Area"         [label="1.0"];
+  "Artist" -> "ArtistType"   [label="1.0"];
+  "Artist" -> "Gender"       [label="1.0"];
+  "Artist" -> "AreaType"     [label="2.0"];
+
+  "ReleaseGroup" -> "ReleaseGroupPrimaryType" [label="1.0"];
+  "ReleaseGroup" -> "ArtistCredit"            [label="1.0"];
+
+  "Release" -> "ReleaseGroup"            [label="1.0"];
+  "Release" -> "ReleasePackaging"        [label="1.0"];
+  "Release" -> "ReleaseStatus"           [label="1.0"];
+  "Release" -> "ArtistCredit"            [label="1.0"];
+  "Release" -> "Language"                [label="1.0"];
+  "Release" -> "ReleaseGroupPrimaryType" [label="2.0"];
+
+  "ReleaseAlias" -> "Release"                 [label="1.0"];
+  "ReleaseAlias" -> "ReleaseAliasType"        [label="1.0"];
+  "ReleaseAlias" -> "ReleasePackaging"        [label="2.0"];
+  "ReleaseAlias" -> "ReleaseGroup"            [label="2.0"];
+  "ReleaseAlias" -> "ReleaseStatus"           [label="2.0"];
+  "ReleaseAlias" -> "ArtistCredit"            [label="2.0"];
+  "ReleaseAlias" -> "Language"                [label="2.0"];
+  "ReleaseAlias" -> "ReleaseGroupPrimaryType" [label="3.0"];
+
+  "ReleaseLabel" -> "Label"                     [label="1.0"];
+  "ReleaseLabel" -> "Release"                   [label="1.0"];
+  "ReleaseLabel" -> "Area"                      [label="2.0"];
+  "ReleaseLabel" -> "LabelType"                 [label="2.0"];
+  "ReleaseLabel" -> "ReleasePackaging"          [label="2.0"];
+  "ReleaseLabel" -> "ReleaseGroup"              [label="2.0"];
+  "ReleaseLabel" -> "ReleaseStatus"             [label="2.0"];
+  "ReleaseLabel" -> "ArtistCredit"              [label="2.0"];
+  "ReleaseLabel" -> "Language"                  [label="2.0"];
+  "ReleaseLabel" -> "AreaType"                  [label="3.0"];
+  "ReleaseLabel" -> "ReleaseGroupPrimaryType"   [label="3.0"];
+
+  "Medium" -> "MediumFormat"                 [label="1.0"];
+  "Medium" -> "Release"                      [label="1.0"];
+  "Medium" -> "ReleasePackaging"             [label="2.0"];
+  "Medium" -> "ReleaseGroup"                 [label="2.0"];
+  "Medium" -> "ReleaseStatus"                [label="2.0"];
+  "Medium" -> "ArtistCredit"                 [label="2.0"];
+  "Medium" -> "Language"                     [label="2.0"];
+  "Medium" -> "ReleaseGroupPrimaryType"      [label="3.0"];
+
+  "Work" -> "WorkType"           [label="1.0"];
+  "Instrument" -> "InstrumentType" [label="1.0"];
+}
+```
