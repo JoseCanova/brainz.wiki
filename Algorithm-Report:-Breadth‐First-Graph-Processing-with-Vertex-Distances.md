@@ -258,7 +258,7 @@ graph LR
   Instrument -- "1.0" --> InstrumentType
 ```
 
-```graphviz
+``` graphviz
 digraph MusicMetadata {
   rankdir=LR;
   node [shape=ellipse, fontsize=10];
