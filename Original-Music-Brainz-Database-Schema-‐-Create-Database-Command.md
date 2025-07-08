@@ -10,3 +10,7 @@ CREATE DATABASE mboriginal
        LC_CTYPE = 'en_US.UTF-8'
        CONNECTION LIMIT = 100
 ```
+
+```sql
+psql -U postgres -c "CREATE DATABASE ..."
+```
