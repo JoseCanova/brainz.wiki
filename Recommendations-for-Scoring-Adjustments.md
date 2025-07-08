@@ -2,12 +2,14 @@
 
 4. Recommendations for Scoring Adjustments
 
-To enhance the prioritization of nodes within your graph or network traversal algorithm, consider the following refinements to your scoring mechanism:
+To enhance the prioritization of nodes within your graph or network traversal algorithm, consider the following
+ refinements to your scoring mechanism:
 
 - **Apply Inverse-Frequency Scaling**  
   Use the formula:  
   `new_score = raw_score / log(visit_count + e)`  
-  This adjustment reduces the dominance of frequently visited nodes by scaling their score inversely with the logarithm of visit count. The addition of Euler’s number `e` helps smooth the scaling and prevent division by zero or extreme penalties for low visit counts. This technique encourages exploration by suppressing overly common paths and promoting less-traveled alternatives.
+  This adjustment reduces the dominance of frequently visited nodes by scaling their score inversely with the logarithm of visit count. 
+The addition of Euler’s number `e` helps smooth the scaling and prevent division by zero or extreme penalties for low visit counts. This technique encourages exploration by suppressing overly common paths and promoting less-traveled alternatives.
 
 - **Incorporate Depth Penalty**  
   Define a weight based on node depth:  
@@ -82,9 +84,10 @@ MutableBaseTypeDescriptionEntity<BaseTypeDescription<?>>{
 	public BaseTypeDescription<?> baseTypeDescription; 
 ``
 
-ReleaseAlias for example seems to be a problem of misconfiguration or in other words unfinished domain definition (its in the domain 
-but was not properly contextualized inside the domain), which again demonstrate that a graph scoring could be used to identity such problems
-in large domains. (need to check musicbrainz domain model to identify the main cause of the problem) since its configure in the mapping csv->java class domain.
+ReleaseAlias for example seems to be a problem of misconfiguration or in other words unfinished domain definition 
+(its in the domain but was not properly contextualized inside the domain), which again demonstrate that a graph 
+scoring could be used to identity such problemsin large domains. (need to check musicbrainz domain model to
+ identify the main cause of the problem) since its configure in the mapping csv->java class domain.
 
 ``` java
 
@@ -159,4 +162,5 @@ The scoring starts with the "entire domain model" which means that **BrainzGraph
 
 
 - **Apply Inverse-Frequency Scaling**
-such suggestion that came from "Neural Networks" was useful to understand missing relations from the "real brainz model" (which is the graph generated with weight on edges (such weight still need adjustments).
+such suggestion that came from "Neural Networks" was useful to understand missing relations from the "real brainz model" 
+(which is the graph generated with weight on edges (such weight still need adjustments).
