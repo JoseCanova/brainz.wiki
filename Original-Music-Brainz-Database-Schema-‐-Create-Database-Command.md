@@ -14,3 +14,7 @@ CREATE DATABASE mboriginal
 ```sql
 psql -U postgres -c "CREATE DATABASE ..."
 ```
+
+```sql
+CREATE TABLESPACE brainzspace LOCATION '/mnt/wwn-part2/postgres_tablespaces/brainzspace';
+```
