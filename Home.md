@@ -6,4 +6,6 @@ Welcome to the brainz wiki!
 
 [Prompt Experiment 1](https://github.com/JoseCanova/brainz/wiki/Prompt-Experiment-1--%E2%80%90-Old-Text-From-2011) 
 
+(Variational Modes)[https://github.com/JoseCanova/brainz/wiki/Experiment-2-%E2%80%90-Vatiational-Modes]
+
 
