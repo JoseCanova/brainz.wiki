@@ -10,5 +10,7 @@ Welcome to the brainz wiki!
 
 [Generate variations that explore the semantic periphery of key terms](https://github.com/JoseCanova/brainz/wiki/Generate-variations-that-explore-the-semantic-periphery-of-key-terms)
 
+[Adjust the "emphasis" or "prominence" of certain semantic components
+](https://github.com/JoseCanova/brainz/wiki/Adjust-the-%22emphasis%22-or-%22prominence%22-of-certain-semantic-components)
 
 
