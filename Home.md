@@ -13,4 +13,4 @@ Welcome to the brainz wiki!
 [Adjust the "emphasis" or "prominence" of certain semantic components
 ](https://github.com/JoseCanova/brainz/wiki/Adjust-the-%22emphasis%22-or-%22prominence%22-of-certain-semantic-components)
 
-
+[Produce grammatically valid but syntactically distinct versions of sentences](https://github.com/JoseCanova/brainz/wiki/Produce-grammatically-valid-but-syntactically-distinct-versions-of-sentences.)
