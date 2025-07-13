@@ -13,9 +13,11 @@ Welcome to the brainz wiki!
 
 [Generate variations that explore the semantic periphery of key terms](https://github.com/JoseCanova/brainz/wiki/Generate-variations-that-explore-the-semantic-periphery-of-key-terms)
 
+[Identify highly frequent or "dominant" semantic components](https://github.com/JoseCanova/brainz/wiki/Identify-highly-frequent-or-%22dominant%22-semantic-components)
+
 [Adjust the "emphasis" or "prominence" of certain semantic components
 ](https://github.com/JoseCanova/brainz/wiki/Adjust-the-%22emphasis%22-or-%22prominence%22-of-certain-semantic-components)
 
 [Treat the input text as a complex signal](https://github.com/JoseCanova/brainz/wiki/Treat-the-input-text-as-a-complex-signal)
 
-[Produce grammatically valid but syntactically distinct versions of sentences](https://github.com/JoseCanova/brainz/wiki/Produce-grammatically-valid-but-syntactically-distinct-versions-of-sentences.)
+[Produce grammatically valid but syntactically distinct versions of sentences](https://github.com/JoseCanova/brainz/wiki/Identify-highly-frequent-or-%22dominant%22-semantic-components)
