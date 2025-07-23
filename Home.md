@@ -23,3 +23,5 @@ Welcome to the brainz wiki!
 [Treat the input text as a complex signal](https://github.com/JoseCanova/brainz/wiki/Treat-the-input-text-as-a-complex-signal)
 
 [Produce grammatically valid but syntactically distinct versions of sentences](https://github.com/JoseCanova/brainz/wiki/Identify-highly-frequent-or-%22dominant%22-semantic-components)
+
+[Dependency-Aware Entity Processing Prioritization in ORM-Backed Systems: A Graph-Based Approach for Data Ingestion and Egress](https://github.com/JoseCanova/brainz/wiki/Dependency%E2%80%90Aware-Entity-Processing-Prioritization-in-ORM%E2%80%90Backed-Systems:-A-Graph%E2%80%90Based-Approach-for-Data-Ingestion-and-Egress)
